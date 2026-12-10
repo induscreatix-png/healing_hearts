@@ -1,0 +1,136 @@
+.doctor-home {
+    display: grid;
+    gap: 28px;
+}
+
+.doctor-home .panel:hover {
+    background: #eaf6f4;
+    border-color: #a9d3d3;
+}
+
+.doctor-home .eyebrow:hover {
+    color: #045e61;
+}
+
+.doctor-welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.doctor-welcome h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin: 12px 0;
+}
+
+.doctor-welcome p {
+    margin-bottom: 0;
+}
+
+.doctor-home-avatar {
+    width: 100px;
+    height: 100px;
+    flex: 0 0 100px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #eaf6f4;
+    font-size: 50px;
+    overflow: hidden;
+}
+
+.doctor-home-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.doctor-home-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+}
+
+.doctor-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    text-align: left;
+    background: white;
+    color: #183b43;
+    border: 1px solid #e3eeee;
+}
+
+.doctor-home .doctor-stat:hover,
+.doctor-home .doctor-stat:focus-visible {
+    background: #087f82;
+    border-color: #087f82;
+    color: white;
+}
+
+.doctor-home .doctor-stat:hover span,
+.doctor-home .doctor-stat:hover strong,
+.doctor-home .doctor-stat:focus-visible span,
+.doctor-home .doctor-stat:focus-visible strong {
+    color: white;
+}
+
+.doctor-stat span {
+    color: #648087;
+}
+
+.doctor-stat strong {
+    color: #087f82;
+    font-size: 30px;
+}
+
+.daily-limit-button:disabled {
+    cursor: not-allowed;
+    opacity: .6;
+}
+
+.daily-limit-button:disabled:hover {
+    transform: none;
+    filter: none;
+    box-shadow: none;
+}
+
+.doctor-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.doctor-section-heading h2 {
+    margin: 0;
+}
+
+.doctor-home .doctor-section-heading .outline:hover,
+.doctor-home .doctor-section-heading .outline:focus-visible {
+    background: #087f82;
+    border-color: #087f82;
+    color: white;
+    filter: none;
+}
+
+@media (max-width: 600px) {
+    .doctor-welcome {
+        align-items: flex-start;
+    }
+
+    .doctor-home-avatar {
+        width: 72px;
+        height: 72px;
+        flex-basis: 72px;
+        font-size: 36px;
+    }
+
+    .doctor-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

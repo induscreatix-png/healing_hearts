@@ -1,0 +1,147 @@
+.gallery-page {
+    max-width: 1200px;
+}
+
+.gallery-admin {
+    display: grid;
+    grid-template-columns: minmax(200px, .7fr) minmax(0, 1.3fr);
+    gap: 28px;
+    margin-bottom: 42px;
+}
+
+.gallery-admin h2,
+.gallery-heading h2 {
+    margin-top: 0;
+}
+
+.gallery-admin p {
+    font-size: 14px;
+}
+
+.gallery-admin .form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.gallery-admin .form label:nth-of-type(2),
+.gallery-admin .form label:nth-of-type(3),
+.gallery-admin .form button,
+.gallery-admin .form .gallery-error {
+    grid-column: 1 / -1;
+}
+
+.gallery-optional,
+.gallery-admin small {
+    color: #648087;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.gallery-error {
+    margin: 0;
+    color: #a32121;
+}
+
+.gallery-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.gallery-heading h2 {
+    margin-bottom: 0;
+}
+
+.gallery-heading span {
+    color: #648087;
+    font-size: 14px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.gallery-card {
+    overflow: hidden;
+    padding: 0;
+    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-4px);
+    border-color: #a9d3d3;
+    box-shadow: 0 14px 34px #1c62621a;
+}
+
+.gallery-card-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background: #eaf6f4;
+}
+
+.gallery-card-content {
+    display: grid;
+    gap: 10px;
+    padding: 20px;
+}
+
+.gallery-card-content time {
+    color: #648087;
+    font-size: 12px;
+}
+
+.gallery-card-content h3,
+.gallery-card-content p {
+    margin: 0;
+}
+
+.gallery-card-content p {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.gallery-card-content .tiny {
+    justify-self: start;
+}
+
+.gallery-empty {
+    text-align: center;
+}
+
+.gallery-empty h3,
+.gallery-empty p {
+    margin: 0;
+}
+
+.gallery-empty p {
+    margin-top: 8px;
+}
+
+@media (max-width: 680px) {
+    .gallery-admin {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-admin .form {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-admin .form label,
+    .gallery-admin .form button,
+    .gallery-admin .form .gallery-error {
+        grid-column: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gallery-card {
+        transition: none;
+    }
+}

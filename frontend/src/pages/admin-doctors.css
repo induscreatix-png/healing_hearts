@@ -1,0 +1,71 @@
+.doctor-admin-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.doctor-admin-actions .danger,
+.danger {
+    background: #b42332;
+    color: white;
+}
+
+.doctor-edit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 18px;
+    text-align: left;
+}
+
+.doctor-edit-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: #41616b;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.doctor-edit-form input,
+.doctor-edit-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d5e5e5;
+    border-radius: 9px;
+    font: inherit;
+}
+
+.doctor-edit-form textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+.admin-doctor-create {
+    margin-bottom: 36px;
+}
+
+.admin-doctor-create > section {
+    margin: 0;
+}
+
+.admin-doctor-create > section h2 {
+    display: none;
+}
+
+.admin-doctor-list-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 0 16px;
+}
+
+.admin-doctor-list-heading h2 {
+    margin: 0;
+}
+
+.admin-doctor-list-heading span {
+    color: #648087;
+    font-size: 14px;
+}

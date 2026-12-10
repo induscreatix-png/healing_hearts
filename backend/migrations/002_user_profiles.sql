@@ -1,0 +1,8 @@
+USE healing_hearts;
+
+ALTER TABLE users
+    ADD COLUMN age TINYINT UNSIGNED NULL,
+    ADD COLUMN cnic VARCHAR(20) NULL,
+    ADD COLUMN father_name VARCHAR(120) NULL,
+    ADD COLUMN address TEXT NULL,
+    ADD COLUMN profile_picture VARCHAR(255) NULL;
